@@ -16,7 +16,11 @@ fine-tuning), not what each line of Python does.
 ## Phase status
 
 - **Phase 1 — classical (TF-IDF + LogReg):** complete. 89.98% test
-  accuracy. Lives in `src/classical.py`.
+  accuracy. Lives in `src/classical.py`. **Retrain after any sklearn
+  version bump** — joblib pickles aren't stable across sklearn
+  versions. Symptom: `AttributeError: 'LogisticRegression' object has
+  no attribute 'multi_class'` (or similar) at `predict_proba` time.
+  Fix: `python train.py classical`.
 - **Phase 2 — PyTorch LSTM from scratch:** complete. 82.90% test
   accuracy. Lives in `src/neural.py`. Uses train/val/test split: vocab
   built from train only, best checkpoint selected by val acc, test acc
