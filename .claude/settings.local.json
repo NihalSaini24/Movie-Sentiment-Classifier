@@ -9,7 +9,9 @@
       "Bash(.venv/bin/pip install *)",
       "Bash(.venv/bin/python -c \"import sklearn, datasets, streamlit, joblib, numpy; print\\('sklearn', sklearn.__version__\\); print\\('datasets', datasets.__version__\\); print\\('streamlit', streamlit.__version__\\); print\\('numpy', numpy.__version__\\)\")",
       "Bash(.venv/bin/python *)",
-      "Bash(.venv/bin/streamlit run *)"
+      "Bash(.venv/bin/streamlit run *)",
+      "Bash(git add *)",
+      "Bash(git commit -m ' *)"
     ]
   }
 }
