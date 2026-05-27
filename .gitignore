@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+
+# Data and trained models (large, regeneratable)
+data/
+models/
+
+# HuggingFace cache (sometimes lands here too)
+.cache/
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store

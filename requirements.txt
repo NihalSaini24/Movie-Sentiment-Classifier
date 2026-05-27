@@ -1,0 +1,13 @@
+# Phase 1 — classical ML baseline (install first)
+scikit-learn>=1.4
+datasets>=2.18
+joblib>=1.3
+streamlit>=1.32
+numpy>=1.26
+
+# Phase 2 — PyTorch neural net
+torch>=2.2
+
+# Phase 3 — HuggingFace transformer fine-tune
+transformers>=4.40
+accelerate>=0.29

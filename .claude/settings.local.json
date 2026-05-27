@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python3 -m pip --version)",
+      "Bash(python3 *)",
+      "Bash(mkdir -p src data models)",
+      "Bash(touch src/__init__.py)",
+      "Bash(.venv/bin/python -m pip install --quiet --upgrade pip)",
+      "Bash(.venv/bin/pip install *)",
+      "Bash(.venv/bin/python -c \"import sklearn, datasets, streamlit, joblib, numpy; print\\('sklearn', sklearn.__version__\\); print\\('datasets', datasets.__version__\\); print\\('streamlit', streamlit.__version__\\); print\\('numpy', numpy.__version__\\)\")",
+      "Bash(.venv/bin/python *)",
+      "Bash(.venv/bin/streamlit run *)"
+    ]
+  }
+}
