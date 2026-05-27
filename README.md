@@ -39,15 +39,12 @@ source .venv/bin/activate
 pip install -r requirements.txt
 ```
 
-(Uncomment Phase 2 / Phase 3 lines in `requirements.txt` before installing
-the dependencies for those phases.)
-
 ## Train a model
 
 ```bash
 python train.py classical      # Phase 1
-# python train.py neural       # Phase 2 (not yet built)
-# python train.py transformer  # Phase 3 (not yet built)
+python train.py neural         # Phase 2
+python train.py transformer    # Phase 3
 ```
 
 The IMDB dataset (~80MB) downloads on first run into `data/`. Trained

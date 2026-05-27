@@ -9,5 +9,7 @@ numpy>=1.26
 torch>=2.2
 
 # Phase 3 — HuggingFace transformer fine-tune
-transformers>=4.40
+# transformers>=4.46 introduced `processing_class=` (the kwarg used in src/transformer.py);
+# `tokenizer=` was removed in 5.x.
+transformers>=4.46
 accelerate>=0.29

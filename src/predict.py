@@ -3,8 +3,6 @@
 Each phase (classical / neural / transformer) exposes its own predict()
 function. This module is the single front door the Streamlit app and CLI
 use, so we can swap or compare models without touching the UI code.
-
-As Phase 2 and Phase 3 land, register their predict functions in MODELS.
 """
 
 from __future__ import annotations
@@ -20,12 +18,12 @@ def _classical_predict(text: str):
 
 
 def _neural_predict(text: str):
-    from . import neural  # noqa: F401 — Phase 2, will exist later
+    from . import neural
     return neural.predict(text)
 
 
 def _transformer_predict(text: str):
-    from . import transformer  # noqa: F401 — Phase 3, will exist later
+    from . import transformer
     return transformer.predict(text)
 
 
