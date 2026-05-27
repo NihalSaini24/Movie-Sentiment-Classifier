@@ -32,7 +32,11 @@
       "Bash(pkill -9 -f \"streamlit\")",
       "Bash(lsof -ti:8501)",
       "Bash(xargs -r kill -9)",
-      "Bash(rm -f /tmp/streamlit.log)"
+      "Bash(rm -f /tmp/streamlit.log)",
+      "Bash(open *)",
+      "Bash(brew --version)",
+      "Bash(brew install *)",
+      "Bash(gh auth *)"
     ]
   }
 }
