@@ -15,7 +15,24 @@
       "Bash(mkdir -p /tmp/streamlit-verify)",
       "Bash(rm -f /tmp/streamlit-verify/*.log /tmp/streamlit-verify/*.png)",
       "Bash(rm -rf /tmp/streamlit-verify/*)",
-      "Read(//private/tmp/streamlit-verify/**)"
+      "Read(//private/tmp/streamlit-verify/**)",
+      "Bash(/Library/Frameworks/Python.framework/Versions/3.12/bin/python -c \"import sklearn; print\\('system sklearn:', sklearn.__version__\\)\")",
+      "Bash(/Library/Frameworks/Python.framework/Versions/3.12/bin/python3 -c \"import sklearn; print\\('framework sklearn:', sklearn.__version__\\)\")",
+      "Bash(.venv/bin/streamlit --version)",
+      "Bash(/Library/Frameworks/Python.framework/Versions/3.12/bin/python3 *)",
+      "Bash(echo \"pid=$!\")",
+      "Bash(curl -s -o /dev/null -w \"HTTP %{http_code}\\\\n\" http://localhost:8501/)",
+      "Read(//tmp/**)",
+      "Bash(kill %1)",
+      "Bash(pkill -f \"streamlit run app.py\")",
+      "Bash(nohup .venv/bin/streamlit run app.py --server.headless=true --server.port=8501 --browser.gatherUsageStats=false)",
+      "Bash(disown)",
+      "Bash(echo \"launched pid=$!\")",
+      "Bash(curl *)",
+      "Bash(pkill -9 -f \"streamlit\")",
+      "Bash(lsof -ti:8501)",
+      "Bash(xargs -r kill -9)",
+      "Bash(rm -f /tmp/streamlit.log)"
     ]
   }
 }
