@@ -202,11 +202,15 @@ def load_model():
 @torch.no_grad()
 def predict(text: str) -> tuple[int, float]:
     tokenizer, model, device = load_model()
+    # DistilBERT has no segment embeddings, so its forward() rejects
+    # token_type_ids. Some tokenizer configs still emit them by default,
+    # so disable explicitly here.
     inputs = tokenizer(
         text,
         return_tensors="pt",
         truncation=True,
         max_length=MAX_LEN,
+        return_token_type_ids=False,
     ).to(device)
     logits = model(**inputs).logits
     probs = torch.softmax(logits, dim=1)[0]
